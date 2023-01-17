@@ -31,7 +31,7 @@ Gangster Legends v2 is a open source PBBG game engine written in PHP using a MyS
 Een engelstalige demo kun je vinden op: http://demo.glscript.net/ 
 **Na het aanmelden ben je automatisch admin op de engelse demo site**
 
-#Bijdragen
+# Bijdragen
 
 Voor nu is het de bedoeling dat alles vertaald wordt en de problemen die er zijn worden opgelost.
 Later zal worden omschreven hoe we modules toe gaan voegen/ontwikkelen.
